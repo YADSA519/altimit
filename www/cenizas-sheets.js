@@ -13,6 +13,54 @@
   /* hojas grandes (cuadros más anchos para que los poderes no se corten): w×h por cuadro, pies en fy, n cuadros por fila.
      fps = velocidad de la animación; once = se juega una vez y queda en el último cuadro; side = se ve de costado (mirando al objetivo) */
   const BIG = {
+    lou: { w: 292, h: 238, fy: 229, n: 4, s: 0.99 },
+    lou_azul: { w: 292, h: 238, fy: 229, n: 4, s: 0.99 },
+    lou_verde: { w: 292, h: 238, fy: 229, n: 4, s: 0.99 },
+    lou_rojo: { w: 292, h: 238, fy: 229, n: 4, s: 0.99 },
+    lou_violeta: { w: 292, h: 238, fy: 229, n: 4, s: 0.99 },
+    lguerra_base: { w: 256, h: 250, fy: 241, n: 4, s: 0.995 },
+    lguerra_igneo: { w: 233, h: 250, fy: 237, n: 4, s: 0.955, fps: 7, once: 1 },
+    lguerra_llamas: { w: 372, h: 250, fy: 239, n: 4, s: 0.809, fps: 8, once: 1 },
+    lguerra_muerte: { w: 381, h: 250, fy: 240, n: 4, s: 0.819, fps: 3.5, dirs: 1, hold: 10 },
+    lhambre_base: { w: 263, h: 250, fy: 242, n: 4, s: 0.977 },
+    lhambre_calavera: { w: 236, h: 250, fy: 238, n: 4, s: 1.014, fps: 6, once: 1 },
+    lhambre_dorada: { w: 240, h: 250, fy: 230, n: 4, s: 1.055, fps: 6, once: 1 },
+    lhambre_muerte: { w: 278, h: 250, fy: 240, n: 4, s: 0.816, fps: 3.5, dirs: 1, hold: 10 },
+    lpeste_base: { w: 259, h: 250, fy: 242, n: 4, s: 0.986 },
+    lpeste_bruma: { w: 253, h: 250, fy: 235, n: 4, s: 1.014, fps: 6, once: 1 },
+    lpeste_trans: { w: 252, h: 250, fy: 241, n: 4, s: 1.002, fps: 4, once: 1 },
+    lpeste_muerte: { w: 335, h: 250, fy: 239, n: 4, s: 0.8, fps: 6, hold: 10 },
+    lmuerte_base: { w: 259, h: 250, fy: 242, n: 4, s: 0.992 },
+    lmuerte_guadana: { w: 255, h: 250, fy: 236, n: 4, s: 1.005, fps: 9, once: 1 },
+    lmuerte_barrido: { w: 375, h: 250, fy: 239, n: 4, s: 0.832, fps: 10, once: 1 },
+    lmuerte_segador: { w: 376, h: 250, fy: 240, n: 4, s: 0.829, fps: 7, once: 1 },
+    lmuerte_runas: { w: 256, h: 250, fy: 241, n: 4, s: 0.995, fps: 6, once: 1 },
+    lmuerte_muerte: { w: 369, h: 250, fy: 239, n: 4, s: 0.844, fps: 3.5, dirs: 1, hold: 10 },
+    lpotestad_base: { w: 248, h: 250, fy: 239, n: 4, s: 0.938 },
+    lpotestad_escudo: { w: 368, h: 250, fy: 240, n: 4, s: 0.744, fps: 7, once: 1 },
+    lpotestad_explo: { w: 354, h: 250, fy: 237, n: 4, s: 0.764, fps: 10, once: 1 },
+    lpotestad_muerte: { w: 328, h: 250, fy: 236, n: 4, s: 0.764, fps: 3.5, dirs: 1, hold: 10 },
+    ldominacion_base: { w: 248, h: 250, fy: 242, n: 4, s: 0.904 },
+    ldominacion_viento: { w: 341, h: 250, fy: 234, n: 4, s: 0.781, fps: 7, once: 1 },
+    ldominacion_atk: { w: 361, h: 250, fy: 241, n: 4, s: 0.761, fps: 8, once: 1 },
+    ldominacion_muerte: { w: 331, h: 250, fy: 241, n: 4, s: 0.761, fps: 3.5, dirs: 1, hold: 10 },
+    ltrono_base: { w: 236, h: 250, fy: 242, n: 4, s: 0.901 },
+    ltrono_orbes: { w: 320, h: 250, fy: 239, n: 4, s: 0.761, fps: 6, once: 1 },
+    ltrono_espectro: { w: 246, h: 250, fy: 241, n: 4, s: 0.909 },
+    ltrono_muerte: { w: 336, h: 250, fy: 239, n: 4, s: 0.758, fps: 3.5, dirs: 1, hold: 10 },
+    lserafin_base: { w: 261, h: 250, fy: 240, n: 4, s: 0.883 },
+    lserafin_alas: { w: 354, h: 250, fy: 240, n: 4, s: 0.749, fps: 4, once: 1 },
+    lserafin_aves: { w: 387, h: 250, fy: 237, n: 4, s: 0.73, fps: 8, once: 1 },
+    lserafin_muerte: { w: 362, h: 250, fy: 239, n: 4, s: 0.744, fps: 3.5, dirs: 1, hold: 10 },
+    lquerubin_base: { w: 252, h: 250, fy: 242, n: 4, s: 0.877 },
+    lquerubin_leon: { w: 303, h: 250, fy: 241, n: 4, s: 0.752 },
+    lquerubin_aguila: { w: 350, h: 250, fy: 240, n: 4, s: 0.761, fps: 7, once: 1 },
+    lquerubin_toro: { w: 344, h: 250, fy: 240, n: 4, s: 0.77, fps: 7, once: 1 },
+    lquerubin_muerte: { w: 362, h: 250, fy: 240, n: 4, s: 0.741, fps: 3.5, dirs: 1, hold: 10 },
+    lofanim_base: { w: 267, h: 250, fy: 241, n: 4, s: 0.812 },
+    lofanim_ojos: { w: 333, h: 250, fy: 239, n: 4, s: 0.744, fps: 6, once: 1 },
+    lofanim_muerte: { w: 328, h: 250, fy: 240, n: 4, s: 0.738, fps: 3.5, dirs: 1, hold: 10 },
+    papel: { w: 320, h: 264, fy: 247, n: 3, fps: 6 },
     corredor_sup: { w: 388, h: 289, fy: 274, n: 4 },
     corredor_run: { w: 388, h: 289, fy: 274, n: 4, fps: 12, side: 1 },
     corredor_smash: { w: 388, h: 289, fy: 274, n: 4, fps: 4, once: 1 },
@@ -155,7 +203,7 @@
   /* NPC rehechos (Azu): se cargan de entrada para que nunca aparezca el dibujo viejo */
   ['azu', 'maxi2', 'ignacio2', 'mercedes', 'sofia_npc'].forEach(n => load('/a/pj/' + fileOf(resolve(n)) + '.png'));
   const SEL = ["sel01", "sel02", "sel03", "sel04", "sel05", "sel07", "sel08", "sel09", "sel11", "sel12", "sel13", "sel14", "sel15", "sel16", "sel17", "sel18", "sel20", "sel21", "sel22", "sel23", "sel24", "sel25", "sel26", "sel27", "sel29", "sel31", "sel34", "sel35"];
-  const ALL = ["corredor_sup", "corredor_run", "corredor_smash", "corredor_pinchos", "sangre", "brea_a", "brea_a_charco", "brea_b", "brea_b_charco", "lich_inv", "joker", "joker_baile", "joker_oro", "joker_lazo", "baston", "baston_atk", "tiempo", "tiempo_atk", "tiempo_stop", "tiempo_stop2", "virtuoso", "virt_elec", "virt_voz", "virt_libro", "reina", "reina_nigro", "reina_rayo", "reina_sombra", "reina_hielo", "reina_fuego", "lich", "tinta", "segador", "caminante", "distorsion", "distorsion_atk", "gemela", "gemela_atk", "gemelo", "gemelo_atk", "mosca", "mosca_real", "muerte", "muerte_f2", "carbon_m", "carbon_h", "slave", "slave_rep", "slave_garra", "gordo", "gordo_atk", "flaco", "flaco_atk", "enano", "enano_atk", "rosa_mvp", "rosa_cuervos", "rosa_sombra", "rocio_mvp", "rocio_fuego", "natsume_mvp", "natsume_inv", "natsume_dash", "alba", "ricardo", "sofia_npc", "daniel", "gisella", "isa", "katy", "nata", "lucre", "lilia_f1", "lilia_f2", "lilia_f3", "mercedes_oscura", "lumen_anciana", "lumen_anciano", "lumen_samurai_urbano", "lumen_katana", "lumen_explorador", "lumen_peregrino", "lumen_samurai", "lumen_viajero", "lumen_arquera", "lumen_peregrina", "gato_luna", "gato_chita", "gato_chino", "gato_bianca", "admin_saco", "fin_ork01", "fin_ork02", "fin_ork03", "fin_ork04", "fin_ork05", "fin_ork06", "fin_ork07", "fin_ork08", "fin_ork09", "fin_ork10", "fin_ork11", "fin_ork12", "fin_ork13", "fin_ork14", "fin_reb01", "fin_reb02", "fin_reb03", "fin_reb04", "fin_reb05", "fin_reb06", "fin_reb07", "fin_reb08", "fin_reb09", "fin_reb10", "fin_reb11", "fin_reb12", "fin_reb13", "fin_reb14", "fin_reb15", "fin_reb16", "agente_patrulla_ork", "ani", "anita", "anixa", "arshi", "azu", "bong", "carolina", "cin", "civil_anciano", "civil_hombre", "civil_m", "civil_mujer", "civil_nene", "civil_trabajador", "claudia", "corredor_final", "corredor_incinerario", "cyn", "dario", "ding", "doctor_ork", "el_sabio", "espectro", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ex17", "ex18", "ex19", "ex20", "ex21", "ex22", "ex23", "ex24", "ex25", "ex26", "ex27", "ex28", "ex29", "ex30", "ex31", "ex32", "ex33", "ex34", "ex35", "ex36", "ex37", "ex38", "ex39", "ex40", "ex41", "eze", "gato", "giuliana", "gusty", "ignacio", "instructor_ork", "irene", "jaqui", "jem", "joaco", "jota", "jota_viejo", "julieta", "kamikaze", "laura", "le_cape", "lean", "leti", "lilia", "lucas", "lucas_hermano", "luis", "mariano", "mariela", "marta", "mary_futuro", "maxi", "mercedes", "mole", "natsume", "norbert", "oficial_ork", "oscuro_hombre", "oscuro_mujer", "pablo_1", "pablo_2", "pablo_3", "pablo_4", "pablo_futuro", "f_aventurera", "f_mecanica", "f_rubia", "f_urbana", "f_cientifica", "f_medica", "f_medica2", "f_hacker", "f_hacker2", "f_oficinista", "h_barbudo", "h_periodista", "h_rockero", "h_picaro", "h_explorador", "h_panuelo", "h_poncho", "h_soldado", "h_mercenario", "h_guerrero", "h_cientifico", "h_espia", "pol_alter", "pol_futuro", "raul", "renzo", "rocio", "romina", "rosa", "ruben", "sabueso", "sam", "sasha", "sel01", "sel02", "sel03", "sel04", "sel05", "sel07", "sel08", "sel09", "sel11", "sel12", "sel13", "sel14", "sel15", "sel16", "sel17", "sel18", "sel20", "sel21", "sel22", "sel23", "sel24", "sel25", "sel26", "sel27", "sel29", "sel31", "sel34", "sel35", "sofia_buena", "sofia_mala", "teby", "tecnico_ork", "tincho", "toby", "tomy", "vanesa", "viajero", "yuki"];
+  const ALL = ["lou", "lou_azul", "lou_verde", "lou_rojo", "lou_violeta", "papel", "corredor_sup", "corredor_run", "corredor_smash", "corredor_pinchos", "sangre", "brea_a", "brea_a_charco", "brea_b", "brea_b_charco", "lich_inv", "joker", "joker_baile", "joker_oro", "joker_lazo", "baston", "baston_atk", "tiempo", "tiempo_atk", "tiempo_stop", "tiempo_stop2", "virtuoso", "virt_elec", "virt_voz", "virt_libro", "reina", "reina_nigro", "reina_rayo", "reina_sombra", "reina_hielo", "reina_fuego", "lich", "tinta", "segador", "caminante", "distorsion", "distorsion_atk", "gemela", "gemela_atk", "gemelo", "gemelo_atk", "mosca", "mosca_real", "muerte", "muerte_f2", "carbon_m", "carbon_h", "slave", "slave_rep", "slave_garra", "gordo", "gordo_atk", "flaco", "flaco_atk", "enano", "enano_atk", "rosa_mvp", "rosa_cuervos", "rosa_sombra", "rocio_mvp", "rocio_fuego", "natsume_mvp", "natsume_inv", "natsume_dash", "alba", "ricardo", "sofia_npc", "daniel", "gisella", "isa", "katy", "nata", "lucre", "lilia_f1", "lilia_f2", "lilia_f3", "mercedes_oscura", "lumen_anciana", "lumen_anciano", "lumen_samurai_urbano", "lumen_katana", "lumen_explorador", "lumen_peregrino", "lumen_samurai", "lumen_viajero", "lumen_arquera", "lumen_peregrina", "gato_luna", "gato_chita", "gato_chino", "gato_bianca", "admin_saco", "fin_ork01", "fin_ork02", "fin_ork03", "fin_ork04", "fin_ork05", "fin_ork06", "fin_ork07", "fin_ork08", "fin_ork09", "fin_ork10", "fin_ork11", "fin_ork12", "fin_ork13", "fin_ork14", "fin_reb01", "fin_reb02", "fin_reb03", "fin_reb04", "fin_reb05", "fin_reb06", "fin_reb07", "fin_reb08", "fin_reb09", "fin_reb10", "fin_reb11", "fin_reb12", "fin_reb13", "fin_reb14", "fin_reb15", "fin_reb16", "agente_patrulla_ork", "ani", "anita", "anixa", "arshi", "azu", "bong", "carolina", "cin", "civil_anciano", "civil_hombre", "civil_m", "civil_mujer", "civil_nene", "civil_trabajador", "claudia", "corredor_final", "corredor_incinerario", "cyn", "dario", "ding", "doctor_ork", "el_sabio", "espectro", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ex17", "ex18", "ex19", "ex20", "ex21", "ex22", "ex23", "ex24", "ex25", "ex26", "ex27", "ex28", "ex29", "ex30", "ex31", "ex32", "ex33", "ex34", "ex35", "ex36", "ex37", "ex38", "ex39", "ex40", "ex41", "eze", "gato", "giuliana", "gusty", "ignacio", "instructor_ork", "irene", "jaqui", "jem", "joaco", "jota", "jota_viejo", "julieta", "kamikaze", "laura", "le_cape", "lean", "leti", "lilia", "lucas", "lucas_hermano", "luis", "mariano", "mariela", "marta", "mary_futuro", "maxi", "mercedes", "mole", "natsume", "norbert", "oficial_ork", "oscuro_hombre", "oscuro_mujer", "pablo_1", "pablo_2", "pablo_3", "pablo_4", "pablo_futuro", "f_aventurera", "f_mecanica", "f_rubia", "f_urbana", "f_cientifica", "f_medica", "f_medica2", "f_hacker", "f_hacker2", "f_oficinista", "h_barbudo", "h_periodista", "h_rockero", "h_picaro", "h_explorador", "h_panuelo", "h_poncho", "h_soldado", "h_mercenario", "h_guerrero", "h_cientifico", "h_espia", "pol_alter", "pol_futuro", "raul", "renzo", "rocio", "romina", "rosa", "ruben", "sabueso", "sam", "sasha", "sel01", "sel02", "sel03", "sel04", "sel05", "sel07", "sel08", "sel09", "sel11", "sel12", "sel13", "sel14", "sel15", "sel16", "sel17", "sel18", "sel20", "sel21", "sel22", "sel23", "sel24", "sel25", "sel26", "sel27", "sel29", "sel31", "sel34", "sel35", "sofia_buena", "sofia_mala", "teby", "tecnico_ork", "tincho", "toby", "tomy", "vanesa", "viajero", "yuki"];
   /* ROSTER: personajes para elegir. cls = clase ORK fija (0 militar · 1 científico · 2 espía) → esos son solo de ORK.
      model = personaje base (sin teñir a mano). */
   /* PERSONAJES CUSTOM: 6 hombres y 6 mujeres a los que se les cambia el color de piel, pelo, ropa y pantalón */
