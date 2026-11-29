@@ -108,9 +108,9 @@ body:has(.ov:not([hidden])) #st-dlg{visibility:hidden}
 #ov-lumen .lumbk{position:relative;width:min(96vw,calc((100dvh - 16px) * 1.5));aspect-ratio:1100/733}
 #ov-lumen .lumbk.osc{aspect-ratio:1100/727}
 #ov-lumen .lumimg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
-#ov-lumen .lumb{position:absolute;height:10%;width:25%;display:flex;align-items:center;gap:4%;background:none;border:2px solid transparent;border-radius:10px;padding:0 1%;cursor:pointer}
+#ov-lumen .lumb{position:absolute;height:9%;width:auto;padding-right:1.2%!important;display:flex;align-items:center;gap:4%;background:none;border:2px solid transparent;border-radius:10px;padding:0 1%;cursor:pointer}
 #ov-lumen .lumb img{height:100%;width:auto}
-#ov-lumen .lumb span{font:700 clamp(10px,1.9vw,20px)/1 Georgia,serif;letter-spacing:.04em;white-space:nowrap}
+#ov-lumen .lumb span{font:700 clamp(9px,1.45vw,16px)/1 Georgia,serif;letter-spacing:.04em;white-space:nowrap}
 #ov-lumen .luz .lumb span{color:#4a2a08;text-shadow:0 0 6px rgba(255,240,200,.8)}
 #ov-lumen .osc .lumb span{color:#f0dcff;text-shadow:0 0 6px #8040c0}
 #ov-lumen .luz .lumb.on{border-color:#ff9a28;box-shadow:0 0 12px rgba(255,160,40,.6)}
@@ -123,12 +123,11 @@ body:has(.ov:not([hidden])) #st-dlg{visibility:hidden}
 /* Lou: preguntas, encuentro con Pablo y cómic final */
 #ov-lou{position:fixed;inset:0;z-index:56;background:rgba(4,3,6,.88);display:flex;align-items:center;justify-content:center}
 #ov-lou[hidden]{display:none}
-#ov-lou .loubox{width:min(520px,92vw);padding:18px 20px;background:rgba(18,12,8,.96);border:2px solid #b8893a;border-radius:12px;color:#f0e4cc;text-align:center;font:600 15px/1.35 system-ui,sans-serif;box-shadow:0 0 30px rgba(255,190,80,.25)}
+#ov-lou .loubox{width:min(520px,92vw);color:#f0e4cc;text-align:center;font:600 15px/1.35 system-ui,sans-serif}
 #ov-lou .loubox img{width:54px;height:54px;display:block;margin:0 auto 4px}
-#ov-lou .loubox b{display:block;color:#ffd860;letter-spacing:.12em;font-size:18px}
-#ov-lou .loubox p{margin:10px 0 14px;font-size:16px}
-#ov-lou .loubox button{display:block;width:100%;margin:7px 0;padding:10px;border-radius:8px;border:1px solid #8a6a3a;background:#2a1c10;color:#f0e4cc;font:600 15px system-ui,sans-serif;cursor:pointer}
-#ov-lou .loubox button.si{background:#6a3c10;font-size:18px;letter-spacing:.2em}
+#ov-lou .loubox p{margin:6px 0 12px;font-size:16px;color:#f3ead8}
+#ov-lou .loubox .btn{display:block;width:100%;margin:7px 0}
+#ov-lou .loubox .btn.si{font-size:22px}
 #ov-lou .loubox small{opacity:.6}
 #ov-lou .loufin p{font:italic 600 19px/1.4 Georgia,serif;color:#ffe8b8}
 #ov-lou .loucomic{display:flex;flex-direction:column;align-items:center;gap:8px}
