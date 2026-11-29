@@ -422,7 +422,7 @@
   ['brz_ork', 'brz_reb', 'b_contencion', 'b_resonancia', 'brz_jefe', 'campera', 'chaleco_t', 'armadura', 'botiquin', 'venda_q', 'kit', 'canister', 'baston', 'pista_ork', 'pista_reb', 'pista', 'fragmento', 'trampa', 'antiveneno', 'linterna', 'receptor', 'pilas', 'jeringa', 'jeringa_max'].forEach(k => ICO(k, k));
   /* Los Lumen: cuidan la última llama de la ciudad en la Iglesia */
   ITEMS.cera = { n: 'Cera de vela', t: 'Misión · Lumen', d: 'Cera negra que llevan encima los Oscuros cerca del Congreso. La Anciana Lumen la junta para las velas del Ojo Solar.', r: 'v' }; ICO('cera', 'nota_naranja');
-  ITEMS.vela_lumen = { n: 'Vela del Ojo Solar', t: 'Accesorio · ÉPICO · no se rompe', d: 'Regalo de los Lumen. En los lugares oscuros ves 80% más lejos y pegás 15% más fuerte. Va en ACC.', eq: 'acc', vis: .8, dmg: .15, r: 'e', epic: 1 }; ICO('vela_lumen', 'joystick_lilia');
+  ITEMS.vela_lumen = { n: 'Vela del Ojo Solar', t: 'Accesorio · ÉPICO · no se rompe', d: 'Regalo de los Lumen. En los lugares oscuros ves 80% más lejos y pegás 15% más fuerte. Va en ACC.', eq: 'acc', vis: .8, dmg: .15, r: 'e', epic: 1 }; ICO('vela_lumen', 'vela_lumen');
   /* ===== ÉPICOS DE LOS MVPs FINALES · nunca se rompen; los "rotos" se consiguen muy de a poco ===== */
   const EP2 = {
     corona_reyes: ['Corona de los 3 Reyes', 'cabeza', { act: 'corona', cd: 25 }, 'HABILIDAD: un golpe fuerte al azar de hielo (te frena y a los 4 s congela 3 s), fuego (quemadura más fuerte que cualquiera) o sombras (pierde el control y se lastima solo). Cada 25 s.'],
@@ -1833,7 +1833,7 @@
   function louComic() { const stop = louMusic(); let i = 1; const b = louBox('<div class="loucomic"><img alt=""><small>tocá para seguir</small></div>'), im = b.querySelector('img');
     const next = () => { if (i > 9) { clearInterval(tm); b.innerHTML = '<div class="loubox gbox loufin"><h2>LOU</h2><p>Esto es un recordatorio para las amistades raras… la amistad rompe toda línea de tiempo.</p><button class="btn solid">❤</button></div>'; b.querySelector('button').onclick = () => { stop(); louClose(); const first = !INV.louFin; INV.louFin = 1; INV.louCor = 1; if (first && !hasItem('corazon_lou')) addItem('corazon_lou', 1); persist(); quickBtns(); if (first) { banner('CORAZÓN ROBÓTICO', 'Ya está en tu mochila: activa el aura de Lou (+200% de vida y +15% de daño)', 4200, '#ffd860'); SND.level(); } }; return; }
       im.src = '/a/ui/lou/v' + i + '.webp'; im.classList.remove('in'); void im.offsetWidth; im.classList.add('in'); i++; };
-    const tm = setInterval(next, 4200); b.onclick = e => { if (e.target.tagName !== 'BUTTON' && i <= 10 && !b.querySelector('.loufin')) next(); }; next(); }
+    const tm = setInterval(next, 8000); b.onclick = e => { if (e.target.tagName !== 'BUTTON' && i <= 10 && !b.querySelector('.loufin')) next(); }; next(); }
   /* skin de Lou: cada 5 golpes que conectan, tira la espada y explota en el piso */
   function louCombo(dmg) { if (!louSkinOn()) return; P.louN = (P.louN || 0) + 1;
     const tg = mobs.filter(m => m.hp > 0 && !m.T.passive && Math.hypot(m.x - P.x, m.y - P.y) < 650).sort((a, b) => Math.hypot(a.x - P.x, a.y - P.y) - Math.hypot(b.x - P.x, b.y - P.y))[0]; if (!tg) return;
