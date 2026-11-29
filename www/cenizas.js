@@ -1644,7 +1644,7 @@
     trono: 'No se mueve: hace girar anillos de orbes y te pausa. A la mitad se vuelve un espectro dorado que camina.',
     serafin: 'Llamas que ciegan y pájaros de fuego. A la mitad le crecen las alas: más rápido y el piso arde.',
     querubin: 'Cambia de cara cada cuarto de vida: león que carga, águila que cae en el círculo, toro que aplasta.',
-    ofanim: 'Un rayo de luz gira como un faro. Cuando abre los ojos, el que se mueve sufre. A la mitad, tres rayos.' };
+    ofanim: 'Un rayo de luz gira como un faro. Cuando abre los ojos, el que se mueve sufre. Ve a los invisibles. A la mitad, tres rayos.' };
   const LUM_DMG = { guerra: 62, hambre: 56, peste: 54, muerte: 64, potestad: 55, dominacion: 52, trono: 54, serafin: 58, querubin: 60, ofanim: 60 };
   const LUM_HP = { guerra: 17000, hambre: 16000, peste: 16000, muerte: 18000, potestad: 13000, dominacion: 13000, trono: 14000, serafin: 15000, querubin: 15000, ofanim: 16000 };
   const LUM_AURA = { guerra: '255,60,40', hambre: '230,190,80', peste: '140,230,60', muerte: '110,180,255', potestad: '255,230,150', dominacion: '170,210,255', trono: '255,210,110', serafin: '255,120,70', querubin: '255,220,140', ofanim: '255,240,190' };
@@ -2816,8 +2816,8 @@
     maintT -= dt; if (maintT <= 0) { maintT = 3; maintainMobs(); }
     const sightMul = (eqHas('b_resonancia') ? 1.4 : 1) * (1 - Math.min(.5, gearSum('sneak'))) * (INV.eq.luz && MAP.dark > .45 ? 1.2 : 1);
     // jugadores que los Oscuros pueden atacar
-    const PLS = [{ id: me.id, me: true, fac: me.faction, x: P.x, y: P.y, ok: !P.dead && P.inv <= 0 && !(P.ghost > 0) && !pSafe, sm: sightMul, mv: P.mv }];
-    others.forEach((o, id) => PLS.push({ id, me: false, fac: o.fac, x: o.x, y: o.y, ok: !o.dead && !o.iv && !inSafe(o.x, o.y), sm: 1, mv: o.mv }));
+    const PLS = [{ id: me.id, me: true, fac: me.faction, x: P.x, y: P.y, ok: !P.dead && P.inv <= 0 && !(P.ghost > 0) && !pSafe, gh: !P.dead && P.inv <= 0 && P.ghost > 0 && !pSafe, sm: sightMul, mv: P.mv }];
+    others.forEach((o, id) => PLS.push({ id, me: false, fac: o.fac, x: o.x, y: o.y, ok: !o.dead && !o.iv && !inSafe(o.x, o.y), gh: !o.dead && !!o.gh && !inSafe(o.x, o.y), sm: 1, mv: o.mv }));
     const live = PLS.filter(p => p.ok);
     flowT -= dt; if (flowT <= 0) { flowT = .3; buildFlowMulti(live); }
     function steer(o, dx, dy, dist) { const c = cellOf(o.x, o.y), d0 = flow[c];
@@ -2841,7 +2841,7 @@
           fx(shooter ? 'bala' : ['tajo_corto', 'impacto'][(Math.random() * 2) | 0], em.x, em.y - (em.T.h || 120) * .5, { w: 120, T: .3, flip: dx < 0 });
           floats.push({ x: em.x, y: em.y - (em.T.h || 150) * .8, t: .7, txt: '-' + dmg, c: '#9fe0ff' }); const by = em.lastBy; mobHit(em, dmg, dx > 0 ? 14 : -14, 0, by); } }
       o.t += dt; o.hurt = Math.max(0, o.hurt - dt); o.lunge = Math.max(0, o.lunge - dt * 3); return true; }
-    mobs.slice().forEach(o => { const T = o.T; if (mobStatus(o, dt)) { o.t += dt; o.hurt = Math.max(0, o.hurt - dt); return; } if (T.ambush) o.sk = o.chasing ? null : T.ambush; if ((o.tame || o.charm > 0) && allyMobAI(o, dt)) return; if (T.ai === 'mvp') { mvpAI(o, dt, live, strikeOn); return; } o.t += dt; o.alpha = Math.min(1, o.alpha + dt * .8); o.hurt = Math.max(0, o.hurt - dt); o.cd = Math.max(0, o.cd - dt); o.lunge = Math.max(0, o.lunge - dt * 3); o.stT -= dt; o.ab -= dt; o.shotT -= dt;
+    mobs.slice().forEach(o => { const T = o.T; if (mobStatus(o, dt)) { o.t += dt; o.hurt = Math.max(0, o.hurt - dt); return; } if (T.ambush) o.sk = o.chasing ? null : T.ambush; if ((o.tame || o.charm > 0) && allyMobAI(o, dt)) return; if (T.ai === 'mvp') { mvpAI(o, dt, o.kind === 'mvp_lofanim' ? live.concat(PLS.filter(p => p.gh)) : live, strikeOn); return; } /* Ofanim ve a los invisibles */ o.t += dt; o.alpha = Math.min(1, o.alpha + dt * .8); o.hurt = Math.max(0, o.hurt - dt); o.cd = Math.max(0, o.cd - dt); o.lunge = Math.max(0, o.lunge - dt * 3); o.stT -= dt; o.ab -= dt; o.shotT -= dt;
       // objetivo: el jugador vivo más cercano que lo pueda ver
       let tg = null, best = 1e9; live.forEach(p => { if (T.fac && p.fac === T.fac) return; const d = Math.hypot(p.x - o.x, p.y - o.y); if (d < T.sight * p.sm * (o.chasing ? 1.4 : 1) && d < best) { best = d; tg = p; } });
       if (T.fac && !T.boss && !T.passive && facHelp(o, T, dt, PLS)) return;
