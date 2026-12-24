@@ -2053,7 +2053,7 @@
       const head = '<h2>' + (ri ? '¡EMPATE!' : 'DADOS') + '</h2><div style="font-size:15px;color:#ffd860;margin-bottom:6px">' + (ri ? 'VUELVEN A TIRAR' : 'TIREN LOS DADOS') + '</div>', row = vals => '<div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">' + r.map((x, i) => '<div style="min-width:70px">' + face(vals[i]) + '<small>' + x[0] + '</small></div>').join('') + '</div>';
       let n = 0; const spin = setInterval(() => { b.innerHTML = head + row(r.map(() => 1 + ((Math.random() * 6) | 0))); if (++n > 10) { clearInterval(spin); b.innerHTML = head + row(r.map(x => x[1])); SND.pick && SND.pick(); ri++; setTimeout(step, 1700); } }, 90); };
     step(); }
-  function mvpLoot(p) { if (p.none) return setTimeout(() => lootBox('SIN OBJETO LEGENDARIO', ['Esta vez no cayó ninguno.'], 3500, '#c8b8a0'), 7000);
+  function mvpLoot(p) { if (p.none) { const M_ = mvpEv && MVPS[mvpEv.mk]; if (M_ && M_.jin) return; /* los jinetes ya dejaron su legendario seguro */ return setTimeout(() => lootBox('SIN OBJETO LEGENDARIO', ['Esta vez no cayó ninguno.'], 3500, '#c8b8a0'), 7000); }
     const it = ITEMS[p.k]; if (!it) return; const give = () => { if (p.to === me.id) { addItem(p.k); persist(); quickBtns(); SND.level(); buzz([80, 40, 160]); }
       lootBox(p.to === me.id ? '¡OBJETO LEGENDARIO!' : 'OBJETO LEGENDARIO', [(p.to === me.id ? 'Te lo ganaste: ' : p.nick + ' se lo ganó: ') + '<b style="color:#ff6a7a">' + it.n + '</b>'], 5500, '#ff3b5c'); };
     if (p.rounds && p.rounds.length) setTimeout(() => diceShow(p.rounds, give), 2600); else setTimeout(give, 2600); }
