@@ -131,7 +131,7 @@ body:has(.ov:not([hidden])) #st-dlg{visibility:hidden}
 #ov-lou .loubox small{opacity:.6}
 #ov-lou .loufin p{font:italic 600 19px/1.4 Georgia,serif;color:#ffe8b8}
 #ov-lou .loucomic{display:flex;flex-direction:column;align-items:center;gap:8px}
-#ov-lou .loucomic img{height:min(82dvh,86vw);width:auto;border:3px solid #e8d8b0;border-radius:6px;opacity:0}
+#ov-lou .loucomic img{height:min(82dvh,86vw);width:auto;max-width:94vw;object-fit:contain;border:3px solid #e8d8b0;border-radius:6px;opacity:0}
 #ov-lou .loucomic img.in{animation:louIn 1s ease forwards}
 #ov-lou .loucomic small{color:#c8b8a0;opacity:.7}
 @keyframes louIn{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
