@@ -487,43 +487,43 @@
     espada_guerra: ['Espada de Guerra', 'arma', { set: 'guerra', dmg: .5 }, '+50% de ataque.'],
     casco_guerra: ['Casco de Guerra', 'cabeza', { set: 'guerra', def: .5 }, 'Amortigua 50% de los golpes.'],
     equipo_guerra: ['Equipo de Guerra', 'ropa', { set: 'guerra', def: .3, thorns: .2, shield: 500, regen: 1 }, 'Amortigua 30% y devuelve 20% como daño.'],
-    anillo_guerra: ['Anillo de Guerra', 'acc', { set: 'guerra', ring: .1 }, 'Une el set de Guerra: +10% a cada pieza. Con las 4 piezas, +30% a cada una.'],
+    anillo_guerra: ['Anillo de Guerra', 'acc', { set: 'guerra', ring: .1 }, 'Une el set de Guerra: +20% a cada pieza. Con las 4 piezas, +50% a cada una.'],
     espada_hambre: ['Espada del Hambre', 'arma', { set: 'hambre', dmg: .3, oh: [{ n: 1, p: .2, fx: { slow: 5, dot: 4, dpsK: .2, c: 'p' }, txt: 'HAMBRE' }] }, '+30% de daño. 20% de que el golpeado pierda fuerza y quede lento 5 s.'],
     casco_hambre: ['Casco del Rey del Hambre', 'cabeza', { set: 'hambre', def: .2, thorns: .05 }, 'Amortigua 20%. El que te pega pierde energía.'],
     equipo_hambre: ['Equipo del Hambre', 'ropa', { set: 'hambre', def: .3, thorns: .1, cura: 1, shield: 500, regen: 1 }, 'Amortigua 30%, devuelve 10% y cada golpe que recibís tiene 10% de curarte 10%.'],
-    anillo_hambre: ['Anillo del Hambre', 'acc', { set: 'hambre', ring: .1 }, 'Une el set del Hambre: +10% a cada pieza. Con las 4, +30%.'],
+    anillo_hambre: ['Anillo del Hambre', 'acc', { set: 'hambre', ring: .1 }, 'Une el set del Hambre: +20% a cada pieza. Con las 4, +50%.'],
     hoz_peste: ['Hoz Pestilente', 'arma', { set: 'peste', dmg: .3, oh: [{ n: 1, p: .2, fx: { dot: 6, dpsK: .35, c: 'p' }, txt: 'ENFERMA' }] }, '+30% de daño y 20% de enfermar: pierde vida más rápido.'],
     casco_peste: ['Casco de la Peste', 'cabeza', { set: 'peste', def: .3, noPois: 1, cura: 1, oh: [{ n: 1, p: .1, fx: { dot: 4, dpsK: .3, c: 'p' } }] }, 'Amortigua 30%, 10% de enfermar, 10% de curarte. Inmune al veneno.'],
     ropa_peste: ['Ropa de la Peste', 'ropa', { set: 'peste', def: .15, espinas: 1, thorns: .05, shield: 500, regen: 1, oh: [{ n: 5, bonus: .25, heal: .1, txt: 'PESTE' }] }, 'El que te pega queda envenenado. Cada 5 golpes pegás 25% más y absorbés 10% de vida.'],
-    colgante_peste: ['Colgante de la Peste', 'acc', { set: 'peste', ring: .1, spd: .05 }, 'Une el set de la Peste: +10% a cada pieza (+30% con las 4). Más rápido.'],
+    colgante_peste: ['Colgante de la Peste', 'acc', { set: 'peste', ring: .1, spd: .05 }, 'Une el set de la Peste: +20% a cada pieza (+50% con las 4). Más rápido.'],
     guadana_jinete: ['Guadaña del Jinete', 'arma', { set: 'muerte', dmg: .15, oh: [{ n: 1, fx: { slow: 2 } }] }, 'Pega a varios a la vez, los vuelve lentos y +15% de daño.'],
     casco_muerte: ['Casco de la Muerte', 'cabeza', { set: 'muerte', def: .15, noFrz: 1, thorns: .05 }, '+15% de protección, inmune a congelarse. El que te pega se vuelve lento.'],
     equipo_muerte: ['Equipo de la Muerte', 'ropa', { set: 'muerte', def: .35, crit: .05, cura: 1, shield: 500, regen: 1 }, 'Amortigua 35%, +5% de críticos y 10% de curarte cuando te pegan.'],
-    colgante_muerte: ['Colgante de la Muerte', 'acc', { set: 'muerte', ring: .1, act: 'orbe', cd: 3 }, 'Une el set de la Muerte (+10%, +30% con las 4). HABILIDAD: orbe congelante cada 3 s.'],
+    colgante_muerte: ['Colgante de la Muerte', 'acc', { set: 'muerte', ring: .1, act: 'orbe', cd: 3 }, 'Une el set de la Muerte (+20%, +50% con las 4). HABILIDAD: orbe congelante cada 3 s: pega fuerte y congela 2 s.'],
     espada_ofanim: ['Espada de Ofanim', 'arma', { set: 'ofanim', dmg: .2, oh: [{ n: 1, p: .12, fx: { stun: 2 }, txt: 'PETRIFICA' }, { n: 4, heal: .05 }] }, 'Luz divina +20%. Puede petrificar 2 s y te cura 5%.'],
     orbe_ofanim: ['Orbe Celestial de Ofanim', 'acc', { set: 'ofanim', act: 'curar', cd: 40 }, 'HABILIDAD: cura 50% a un aliado cerca. Si no hay, te cura a vos. Cada 40 s.'],
     cinturon_ofanim: ['Cinturón de Ofanim', 'brazo', { set: 'ofanim', def: .3, oh: [{ n: 7, fx: { stun: 4 }, txt: 'PETRIFICA' }] }, 'Te protege 30% y petrifica a tu víctima de 3 a 5 s.'],
-    anillo_ofanim: ['Anillo de Ofanim', 'acc', { set: 'ofanim', ring: .15, act: 'refuerzoO', cd: 900 }, 'Une el set de Ofanim: +15% a cada pieza. HABILIDAD: cura o +15% de defensa 10 min (cada 15 min).'],
+    anillo_ofanim: ['Anillo de Ofanim', 'acc', { set: 'ofanim', ring: .15, act: 'refuerzoO', cd: 900 }, 'Une el set de Ofanim: +30% a cada pieza (+60% con las 4). HABILIDAD: cura o +15% de defensa 10 min (cada 15 min).'],
     lanza_querubin: ['Lanza de Querubín', 'arma', { set: 'querubin', dmg: .15, oh: [{ n: 1, fx: { dot: 3, dpsK: .3, c: 'f' } }] }, 'Quema: +15% de daño, y quema a todos los de alrededor.'],
     casco_querubin: ['Casco de Querubín', 'cabeza', { set: 'querubin', def: .1, noBurn: 1, noPois: 1, noSlow: 1, oh: [{ n: 6, bonus: .1, txt: 'LUZ' }] }, 'Te protege del fuego y de toda maldición. Suma daño de luz.'],
     manos_querubin: ['Manos de Querubín', 'brazo', { set: 'querubin', dmg: .1, crit: .05 }, 'Maldiciones y ataques 10% más fuertes, 5% de crítico.'],
-    ropaje_querubin: ['Ropaje de Querubín', 'ropa', { set: 'querubin', full: .05, def: .3, thorns: .05, cura: 1, shield: 500, regen: 1 }, 'Te protege 30%, refleja 5% y te cura. Con las 4 piezas de Querubín: SET, +5% a cada una.'],
+    ropaje_querubin: ['Ropaje de Querubín', 'ropa', { set: 'querubin', full: .05, def: .3, thorns: .05, cura: 1, shield: 500, regen: 1 }, 'Te protege 30%, refleja 5% y te cura. Con las 4 piezas de Querubín: SET, +20% a cada una.'],
     espada_serafin: ['Espada de Serafín', 'arma', { set: 'serafin', dmg: .2, oh: [{ n: 1, p: .1, fx: { dot: 3, dpsK: .3, c: 's' }, txt: 'SANGRA' }] }, '+20% de daño y 10% de sangrado 3 s.'],
     equipo_serafin: ['Equipo de Serafín', 'ropa', { set: 'serafin', def: .3, shield: 500, regen: 1, oh: [{ n: 1, p: .05, fx: { dot: 3, dpsK: .3, c: 's' }, heal: .05 }] }, 'Te protege 30%, 5% de sangrado y te cura 5%.'],
     colgante_serafin: ['Colgante de Serafín', 'acc', { set: 'serafin', dmg: .1, oh: [{ n: 5, fx: { dot: 3, dpsK: .3, c: 'f' }, txt: 'QUEMA' }, { n: 3, heal: .1 }] }, '+10% a la espada. Quema cada 5 golpes y te cura cada 3.'],
-    anillo_serafin: ['Anillo de Serafín', 'acc', { set: 'serafin', ring: .1, act: 'refuerzoS', cd: 900 }, 'Une el set: +10% a cada pieza. HABILIDAD: más poder a un aliado 10 min, o más velocidad para vos (cada 15 min).'],
+    anillo_serafin: ['Anillo de Serafín', 'acc', { set: 'serafin', ring: .1, act: 'refuerzoS', cd: 900 }, 'Une el set: +20% a cada pieza (+40% con las 4). HABILIDAD: más poder a un aliado 10 min, o más velocidad para vos (cada 15 min).'],
     balanza_trono: ['Balanza del Trono', 'arma', { set: 'trono', dmg: .3, oh: [{ n: 1, p: .03, heal: .1, txt: 'BENDICIÓN' }] }, 'Daño sagrado +30%. 3% de curarte o darte velocidad.'],
     colgante_trono: ['Colgante del Trono', 'acc', { set: 'trono', act: 'pausa', cd: 15, rCont: .05 }, 'HABILIDAD: pausás a tu enemigo 5 s (si le pegás se despierta). Cada 15 s.'],
     ropaje_trono: ['Ropaje del Trono', 'ropa', { set: 'trono', dmg: .15, def: .1, noSlow: 1, shield: 500, regen: 1 }, '+15% de golpe, +10% de defensa, inmune a que te frenen.'],
-    capucha_trono: ['Capucha del Trono', 'cabeza', { set: 'trono', ring: .1, def: .15, oh: [{ n: 10, bonus: 1, txt: 'GOLPE SUPREMO' }] }, 'Une el set: +10% a cada pieza. Protege 15%. Cada 10 golpes, golpe supremo.'],
+    capucha_trono: ['Capucha del Trono', 'cabeza', { set: 'trono', ring: .1, def: .15, oh: [{ n: 10, bonus: 1, txt: 'GOLPE SUPREMO' }] }, 'Une el set: +20% a cada pieza (+40% con las 4). Protege 15%. Cada 10 golpes, golpe supremo.'],
     cetro_dominacion: ['Cetro de Dominación', 'arma', { set: 'dominacion', act: 'cetro', cd: 3 }, 'HABILIDAD al azar cada 3 s: congelar, quemar o electrificar.'],
     ropaje_dominacion: ['Ropaje de Dominación', 'ropa', { set: 'dominacion', def: .3, rFuego: .5, noFrz: 1, shield: 500, regen: 1 }, 'Te protege de las magias elementales y 30% de todo.'],
     acc_dominacion: ['Accesorio de Dominación', 'acc', { set: 'dominacion', spd: .1, dodge: .1 }, 'Caminás más rápido y esquivás lo que te tiran.'],
-    anillo_dominacion: ['Accesorio II de Dominación', 'acc', { set: 'dominacion', ring: .1 }, 'Une el set: +10% a cada pieza.'],
+    anillo_dominacion: ['Accesorio II de Dominación', 'acc', { set: 'dominacion', ring: .1 }, 'Une el set: +20% a cada pieza (+40% con las 4).'],
     espada_potestad: ['Espada de la Potestad', 'arma', { set: 'potestad', def: .3, dmg: .1 }, 'Te protege 30% y pega 10% más con luz sagrada.'],
     hombreras_potestad: ['Hombreras de la Potestad', 'brazo', { set: 'potestad', def: .1, spd: .03 }, '10% contra todo daño y 3% más rápido.'],
     escudo_potestad: ['Escudo de la Potestad', 'acc', { set: 'potestad', act: 'escudo', cd: 60 }, 'HABILIDAD: escudo divino: 10 minutos de +25% de defensa. Cada 60 s.'],
-    ropaje_potestad: ['Ropaje de la Potestad', 'ropa', { set: 'potestad', ring: .1, cura: 1, shield: 500, regen: 1 }, 'Une el set: +10% a cada pieza. Te cura cuando te pegan.'] };
+    ropaje_potestad: ['Ropaje de la Potestad', 'ropa', { set: 'potestad', ring: .1, cura: 1, shield: 500, regen: 1 }, 'Une el set: +20% a cada pieza (+40% con las 4). Te cura cuando te pegan.'] };
   const LUM_SET = {}; Object.entries(EPL).forEach(([k, [n, eq, st, d]]) => { const leg = /guerra|hambre|peste|muerte/.test(st.set); ITEMS[k] = Object.assign({ n, eq, d, t: EPT[eq] + (leg ? ' · LEGENDARIO · JINETE' : ' · ÉPICO · LUMEN'), r: leg ? 'l' : 'e', epic: 1 }, st); ICO(k, k); (LUM_SET[st.set] = LUM_SET[st.set] || []).push(k); });
   Object.assign(WEAP, { espada_guerra: { n: 'ESPADA DE GUERRA', dmg: 8, range: 155, cd: .34, kb: 40, mul: 2.2 }, espada_hambre: { n: 'ESPADA DEL HAMBRE', dmg: 7, range: 150, cd: .34, kb: 30, mul: 2.1 }, hoz_peste: { n: 'HOZ PESTILENTE', dmg: 7, range: 165, cd: .36, kb: 30, mul: 2.1 },
     guadana_jinete: { n: 'GUADAÑA', dmg: 7, range: 200, cd: .42, kb: 40, mul: 2.2 }, espada_ofanim: { n: 'ESPADA DE OFANIM', dmg: 7, range: 150, cd: .32, kb: 30, mul: 2.1 }, lanza_querubin: { n: 'LANZA DE QUERUBÍN', dmg: 6, range: 195, cd: .4, kb: 30, mul: 2.1 },
@@ -533,7 +533,7 @@
   function setStat(st) { if (!INV || !INV.eq || (st !== 'dmg' && st !== 'def')) return 0; let s = 0; const eq = Object.values(INV.eq).filter(k => k && ITEMS[k] && ITEMS[k].set);
     const by = {}; eq.forEach(k => (by[ITEMS[k].set] = by[ITEMS[k].set] || []).push(k));
     Object.entries(by).forEach(([set, ks]) => { const ring = ks.map(k => ITEMS[k].ring).find(Boolean), full = ks.map(k => ITEMS[k].full).find(Boolean), jin = /guerra|hambre|peste|muerte/.test(set); let b = 0;
-      if (ring) b = jin ? (ks.length >= 4 ? .3 : .1) : (ks.length >= 4 ? ring * 1.5 : ring); else if (full && ks.length >= 4) b = full;
+      if (ring) b = jin ? (ks.length >= 4 ? .5 : .2) : (ks.length >= 4 ? ring * 4 : ring * 2); else if (full && ks.length >= 4) b = full * 4;
       if (b) ks.forEach(k => { if (ITEMS[k][st]) s += b; }); }); return s; }
   /* refuerzos por tiempo (anillos de Ofanim y Serafín, escudo de Potestad) */
   function buffX(st) { const B = INV && INV.lumB; if (!B) return 0; let s = 0; Object.values(B).forEach(b => { if (b.until > Date.now() && b[st]) s += b[st]; }); return s; } ITEMS.cadena_carbon.lanzaT = 1;
@@ -1053,7 +1053,11 @@
   function randomWalkCell(minDist) { for (let k = 0; k < 400; k++) { const c = (Math.random() * grid.length) | 0; if (!grid[c]) continue; const x = (c % GW + .5) * CW, y = (((c / GW) | 0) + .5) * CW; if (Math.hypot(x - P.x, y - P.y) > minDist && !(MAP.exits || []).some(e => x / WS >= e.r[0] - 40 && x / WS <= e.r[2] + 40 && y / WS >= e.r[1] - 40 && y / WS <= e.r[3] + 40)) return [x, y]; } return null; }
   let pkSeq = 0;
   function spawnPickup(k, at, w) { if (!at && netMode === 'MULTI_CLIENT') return; const p = at || randomWalkCell(300); if (!p) return; const kk = resolveLoot(k || pickW(LOOT[mapKey] || LOOT.parque), w); if (!ITEMS[kk]) return; const pid = me.id.slice(0, 6) + '-' + (pkSeq++) + '-' + ((Math.random() * 1e4) | 0); pickups.push({ k: kk, x: p[0], y: p[1], t: Math.random() * 6, pid, loc: !at }); if (netMode !== 'SOLO') net('drop', { pid, k: kk, x: Math.round(p[0]), y: Math.round(p[1]) }); }
-  function addItem(k, n) { INV.items[k] = (INV.items[k] || 0) + (n || 1); }
+  /* legendarios: no se pueden tener repetidos; el que sobra cae al piso para que lo agarre otro jugador */
+  const legOwned = k => ITEMS[k] && ITEMS[k].r === 'l' && ((INV.items[k] || 0) > 0 || Object.values(INV.eq || {}).includes(k));
+  function legDrop(k) { const pid = (me ? me.id.slice(0, 6) : 'x') + Date.now() + ((Math.random() * 1e3) | 0), x = Math.round(P.x + rnd(-60, 60)), y = Math.round(P.y + rnd(20, 60)); pickups.push({ k, x, y, t: 0, pid, cool: 2 }); net('drop', { pid, k, x, y });
+    floats.push({ x: P.x, y: P.y - 240, t: 1.4, txt: 'YA LO TENÉS · QUEDÓ EN EL PISO', c: '#ffd860' }); toast('Ya tenés ' + ITEMS[k].n + ': no se puede tener repetido. Quedó en el piso para otro jugador.'); }
+  function addItem(k, n) { n = n || 1; if (ITEMS[k] && ITEMS[k].r === 'l') { if (legOwned(k)) { for (let i = 0; i < n; i++) legDrop(k); return; } if (n > 1) { for (let i = 1; i < n; i++) legDrop(k); n = 1; } } INV.items[k] = (INV.items[k] || 0) + n; }
   function hasItem(k) { return (INV.items[k] || 0) > 0; }
   const dmgMult = () => { let m = 1; if (P.jefe > 0) m *= .5; if (eqHas('b_contencion')) m *= .7; if (P.bRes > 0) m *= .8; if (bendOn('bendK')) m *= .8; if (INV.eq.cabeza === 'mascara' && /refugioSub|bunker|lab|patio/.test(mapKey)) m *= .8; m *= 1 - Math.min(.7, gearSum('def')); return m; }; /* tope de defensa 70%: nadie es inmortal */
   function classMult(mk) { if (!mk || me.faction !== 'ork') return 1; let m = .85; const c = (look && look.cls) || 0;
@@ -1972,7 +1976,7 @@
       else eat(); callMvp(it.mvp); return true; }
     return false; }
   /* habilidades de los épicos nuevos */
-  function useHab2(it, fx, near) { const dmg = playerDmg();
+  function useHab2(it, dirV, near) { const dmg = playerDmg();
     if (it.act === 'corona') { const o = near(650); if (!o) { toast('No hay nadie cerca.'); return false; } const r = (Math.random() * 3) | 0;
       if (r === 0) { hitMob(o, Math.round(dmg * 2.5), 0, 0, { slow: 4 }); setTimeout(() => { if (o.hp > 0) mobFx(o, { stun: 3, k: 'frz' }); }, 4000); floats.push({ x: o.x, y: o.y - 240, t: 1, txt: 'HIELO', c: '#bfefff' }); }
       else if (r === 1) { hitMob(o, Math.round(dmg * 2), 0, 0, { dot: 6, dps: Math.round(dmg * 1.4), c: 'f' }); floats.push({ x: o.x, y: o.y - 240, t: 1, txt: 'FUEGO', c: '#ff9a40' }); }
@@ -1999,7 +2003,7 @@
     if (it.act === 'refuerzoS') { INV.lumB = INV.lumB || {}; const al = [...others.entries()].filter(([, o]) => !o.dead && Math.hypot(o.x - P.x, o.y - P.y) < 520); if (al.length) { net('pfx', { to: al[0][0], fx: { buff: { k: 'serafin', dmg: .25, ms: 600000 }, by: me.nick } }); toast('Le diste el fuego del Serafín: +25% de poder por 10 minutos.'); } else { INV.lumB.serafin = { until: Date.now() + 600000, spd: .2, dmg: .1 }; banner('ALAS DEL SERAFÍN', 'Más rápido 10 minutos', 2000, '#ff9a60'); } persist(); return true; }
     if (it.act === 'cetro') { const o = near(560); if (!o) { toast('No hay nadie cerca.'); return false; } const r = (Math.random() * 3) | 0, f = [{ stun: 2, k: 'frz' }, { dot: 5, dps: Math.round(dmg * 1.2), c: 'f' }, { stun: 1.5, dot: 3, dps: Math.round(dmg * .8), c: 'p' }][r]; const el = eqHas('anillo_dominacion') && r === 2 ? 1.3 : 1;
       hitMob(o, Math.round(dmg * 1.5 * el), 0, 0, f); floats.push({ x: o.x, y: o.y - 240, t: 1, txt: ['CONGELADO', 'QUEMADO', 'ELECTRIFICADO'][r], c: ['#bfefff', '#ff9a40', '#9fd8ff'][r] }); SND.shot(); return true; }
-    if (it.act === 'orbe') { const o = near(520); if (!o) { toast('No hay nadie cerca.'); return false; } fx('onda', o.x, o.y - 60, { w: 200, T: .4, grow: .3 }); hitMob(o, Math.round(dmg * 1.3), 0, 0, { stun: 2, k: 'frz' }); floats.push({ x: o.x, y: o.y - 240, t: 1, txt: 'ORBE DE LA MUERTE', c: '#9fd8ff' }); return true; }
+    if (it.act === 'orbe') { const o = near(520); if (!o) { toast('No hay nadie cerca.'); return false; } fx('onda', o.x, o.y - 60, { w: 200, T: .4, grow: .3 }); hitMob(o, Math.round(dmg * 2), 0, 0, { stun: 2, k: 'frz' }); floats.push({ x: o.x, y: o.y - 240, t: 1, txt: 'ORBE DE LA MUERTE', c: '#9fd8ff' }); return true; }
     if (it.act === 'sombra10') { P.osc10 = 10; banner('CUBIERTO DE OSCURIDAD', '10 segundos inmortal', 1800, '#c090ff'); return true; }
     return null; }
   function mvpTick(dt) { if (!mvpEv || !MAP.mvp) return; mvpEv.t += dt; lumTick(dt);
@@ -2822,7 +2826,7 @@
     shake = Math.max(0, shake - dt); updateShots(dt); updateMobShots(dt); sueroTick(false);
     gearTick(dt); mvpTick(dt); fxTick(dt); P.vendaCd = Math.max(0, (P.vendaCd || 0) - dt); P.ghost = Math.max(0, (P.ghost || 0) - dt); P.ghostCd = Math.max(0, (P.ghostCd || 0) - dt);
     $('#shop-b').hidden = true; const nn = nearNpc(); const rv = mvpEv && mvpEv.rev; const al = $('#a-lab'); if (al) { const want = rv ? 'REVIVIR' : nn ? nn.nm : 'HABLAR'; if (al.textContent !== want) al.textContent = want; } $('#btn-a').hidden = !nn && !rv; npcsHere().forEach(n => { if (n.sayT > 0) n.sayT -= dt; });
-    for (let i = pickups.length - 1; i >= 0; i--) { const q = pickups[i]; q.t += dt; if (q.cool > 0) { q.cool -= dt; continue; } if (!P.dead && Math.hypot(q.x - P.x, (q.y - P.y) * 1.2) < 70) { pickups.splice(i, 1); if (q.k === 'pista') q.k = PISTA(); q.k = resolveLoot(q.k); if (!ITEMS[q.k]) continue; const got = takeItem(q.k); if (got) q.k = got; SND.pick(); buzz(20);
+    for (let i = pickups.length - 1; i >= 0; i--) { const q = pickups[i]; q.t += dt; if (q.cool > 0) { q.cool -= dt; continue; } if (legOwned(q.k)) continue; /* un legendario que ya tenés lo dejás para otro */ if (!P.dead && Math.hypot(q.x - P.x, (q.y - P.y) * 1.2) < 70) { pickups.splice(i, 1); if (q.k === 'pista') q.k = PISTA(); q.k = resolveLoot(q.k); if (!ITEMS[q.k]) continue; const got = takeItem(q.k); if (got) q.k = got; SND.pick(); buzz(20);
         if (EXP && /^pista_/.test(q.k) && INV.items[q.k] >= 3) { INV.items[q.k] -= 3; if (!INV.items[q.k]) delete INV.items[q.k]; addItem(BRZ()); setTimeout(() => toast('Juntaste 3 pistas: tenés el ' + ITEMS[BRZ()].n.toLowerCase() + '. Usalo desde la MOCHILA.'), 1200); } if (q.k === 'suero') sueroTaken(); if (q.pid) net('took', { pid: q.pid });
         if (got === q.k && !(ITEMS[q.k].gun && INV.items[q.k] > 1)) toast('Encontraste: ' + ITEMS[q.k].n + (ITEMS[q.k].r && ITEMS[q.k].r !== 'g' ? ' (' + RAR[ITEMS[q.k].r][0] + ')' : '') + (ITEMS[q.k].eq ? ' · equipalo desde la MOCHILA' : ITEMS[q.k].hab ? ' · va en HABILIDAD' : ''));
         if (q.k === 'pagina') { const n = INV.items.pagina; floats.push({ x: P.x, y: P.y - 210, t: 1.6, txt: 'página ' + n, c: '#e8e4da' }); }
@@ -3176,6 +3180,6 @@
     const lv = lvlOf(P.xp); if (!P.dead && P.hp < maxHp(lv) * .25) { c.fillStyle = 'rgba(120,10,5,' + (.12 + Math.sin(t * 5) * .08) + ')'; c.fillRect(0, 0, VW, VH); }
   }
 
-    window.__cz = { EXP, t2: { walkable, quickBtns, callMvp, q2Talk, ev: () => mvpEv, MVPS, objs: () => mvpObjs, openLib, openLumen, startMvp, warpTo: (k) => warpTo(k), louTalk, louComic, ecoTalk, lootBox, mvpWon, applyPfx, gearHit, useHab2 }, npcs: () => npcsHere(), talk: () => { const n = nearNpc(); if (n) talkNpc(n); return n && n.k; }, get skins() { return mySkins; }, get look() { return look; }, get net() { return { mode: netMode, peers, sent: NETC.sent, recv: NETC.recv, gotFull }; }, get host() { return isHost; }, get hostId() { return hostId; }, set unlocks(v) { unlocks = v; }, get unlocks() { return unlocks; }, mshots, clouds, killMob, get suero() { return suero; }, get P() { return P; }, get INV() { return INV; }, pickups, mobs, ITEMS, ICONS, walkable: (x, y) => walkable(x, y), othersMap: others, spawnMob, spawnPickup, useItem, useHab, attack, takeItem, get map() { return mapKey; }, warp: k => enterMap(k, 0, 0) };
+    window.__cz = { EXP, t2: { walkable, quickBtns, callMvp, q2Talk, ev: () => mvpEv, MVPS, objs: () => mvpObjs, openLib, openLumen, startMvp, warpTo: (k) => warpTo(k), louTalk, louComic, ecoTalk, useHab, addItem, lootBox, mvpWon, applyPfx, gearHit, useHab2 }, npcs: () => npcsHere(), talk: () => { const n = nearNpc(); if (n) talkNpc(n); return n && n.k; }, get skins() { return mySkins; }, get look() { return look; }, get net() { return { mode: netMode, peers, sent: NETC.sent, recv: NETC.recv, gotFull }; }, get host() { return isHost; }, get hostId() { return hostId; }, set unlocks(v) { unlocks = v; }, get unlocks() { return unlocks; }, mshots, clouds, killMob, get suero() { return suero; }, get P() { return P; }, get INV() { return INV; }, pickups, mobs, ITEMS, ICONS, walkable: (x, y) => walkable(x, y), othersMap: others, spawnMob, spawnPickup, useItem, useHab, attack, takeItem, get map() { return mapKey; }, warp: k => enterMap(k, 0, 0) };
   boot().catch(e => { $('#load-t').textContent = 'Error al cargar: ' + (e.message || e); });
 })();
