@@ -2522,9 +2522,9 @@
   /* Mercedes oscura: una vez por semana aparece en un laboratorio (al azar); al entrar la ves un instante y desaparece */
   const MERC_MAPS = ['lab', 'lab_cuarentena', 'centro_ork'], semana = () => Math.floor(dayN() / 7), mercMap = () => MERC_MAPS[hashStr('merc' + semana()) % MERC_MAPS.length];
   let MERC = null;
-  /* ===== ECO DE MEMORIA (mamá): de Navidad a Reyes aparece una grieta temporal en la casa de Pablo. Al tocarla, el cómic del abrazo. Una vez por jugador ===== */
+  /* ===== ECO DE MEMORIA (mamá): de Navidad a Reyes hay una grieta temporal en la casa de Pablo. Al tocarla, el cómic del abrazo. Se puede ver todas las veces ===== */
   const ECO_DE = Date.UTC(2026, 11, 25, 3, 0), ECO_A = Date.UTC(2027, 0, 7, 3, 0);
-  function ecoNpcs() { if (EXP || !INV || !MAP || !MAP.spawn || mapKey !== 'casa_pablo' || INV.ecoMama27) return []; const now = Date.now(); if (now < ECO_DE || now > ECO_A) return [];
+  function ecoNpcs() { if (EXP || !INV || !MAP || !MAP.spawn || mapKey !== 'casa_pablo') return []; /* queda hasta Reyes: se puede volver a ver todas las veces */ const now = Date.now(); if (now < ECO_DE || now > ECO_A) return [];
     const [sx, sy] = MAP.spawn; return [{ obj: 1, grieta: 1, nm: 'GRIETA TEMPORAL · tocala', x: sx + 200, y: sy - 40 }]; }
   function ecoRiftDraw(c, ox, oy, zoom, t) { const h = 210 * zoom, cy = oy - h / 2 - 10 * zoom; c.save(); c.globalCompositeOperation = 'lighter';
     const g = c.createRadialGradient(ox, cy, 0, ox, cy, h * .75); g.addColorStop(0, 'rgba(190,120,255,.45)'); g.addColorStop(1, 'rgba(120,60,220,0)'); c.fillStyle = g; c.fillRect(ox - h, cy - h, h * 2, h * 2);
